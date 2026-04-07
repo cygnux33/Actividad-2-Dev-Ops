@@ -1,0 +1,8 @@
+Iniciando respaldo...
+tar: Removing leading `/' from member names
+Completed 51.3 KiB/51.3 KiB (911.8 KiB/s) with 1 file(s) remainingupload failed: ./backup_2026-04-06.tar.gz to s3://mi-bucket-ejemplo/backup_2026-04-06.tar.gz An error occurred (AccessDenied) when calling the PutObject operation: Access Denied
+Error en la subida del respaldo.
+Iniciando respaldo...
+tar: Removing leading `/' from member names
+Completed 51.5 KiB/51.5 KiB (557.7 KiB/s) with 1 file(s) remainingupload: ./backup_2026-04-06.tar.gz to s3://backup-alonso-montiel-123/backup_2026-04-06.tar.gz
+Respaldo subido exitosamente.
